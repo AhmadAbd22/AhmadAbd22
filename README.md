@@ -1,21 +1,76 @@
-# 💫 About Me:
-An undergraduate Software Engineer building web apps and exploring different tech stacks to strengthen my core skills. Fond of meaningful design in apps.
-<br>🔭 I’m currently working on improving my .NET Core MVC skills.  <br>🌱 I’m currently learning advanced concepts in Software Engineering, AI, and backend development.  <br>⚡ Fun fact: I started my professional journey in sales and team management before fully diving into software development!<br>
-
-# 💻 Tech Stack:
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-# 📊 GitHub Stats:
-
+<!-- Header -->
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=AhmadAbd22&theme=dark&hide_border=false" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadAbd22&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
+  <img src="./assets/header.svg" width="100%" />
 </p>
 
-### 🔝 Top Contributed Repo
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=AhmadAbd22&limit=5&theme=dark&combine_all_yearly_contributions=true" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=%24+langgraph+run+career_agent;loading+.NET+%2B+Python+backends...;building+AI+agents+with+LangGraph+%2B+RAG;status%3A+OPEN_TO_WORK" />
 </p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-abdullah-3b3638312/)
+---
+
+### graph
+<p align="center"><img src="./assets/pipeline.svg" width="100%" /></p>
+
+### run
+<p align="center"><img src="./assets/agent-run.svg" width="100%" /></p>
+
+---
+
+### tools
+<p align="center"><img src="./assets/tools.svg" width="100%" /></p>
+
+---
+
+### outputs
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+**PathPilot** · *building* · Final Year Project<br>
+AI career planning app. LangGraph agents plan roadmaps and schedule tasks using RAG memory of each user, on a FastAPI backend with a React Native (Expo) app and custom JWT auth.
+<br><sub>Private repo</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Dastaan** · *live*<br>
+Flask bookstore API with JWT roles, PostgreSQL and SQLAlchemy.
+<br>[Repo](https://github.com/AhmadB23/FlaskAPI) · [Live demo](https://daastan.onrender.com/index.html)
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**E-Commerce Website**<br>
+ASP.NET Core MVC, Razor Pages, AJAX, EF Core, MSSQL.
+<br>[Repo](https://github.com/AhmadAbd22/E-Commerce-Website)
+</td>
+<td valign="top">
+
+**Library Management System**<br>
+.NET, Admin and Customer roles, Repository Pattern.
+<br>[Repo](https://github.com/AhmadAbd22/Library-Management-System)
+</td>
+</tr>
+</table>
+
+---
+
+### activity
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AhmadAbd22&hide_border=true&background=0D1117&stroke=30363D&ring=3FB950&fire=3FB950&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=8B949E&dates=6E7681&font_family=JetBrains%20Mono" width="100%" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhmadAbd22/AhmadAbd22/output/contrib-graph-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AhmadAbd22/AhmadAbd22/output/contrib-graph-dark.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+<p align="center"><code>linkedin</code> <a href="https://www.linkedin.com/in/ahmad-abdullah-dev/">/in/ahmad-abdullah-dev</a> &nbsp;·&nbsp; <code>email</code> <a href="mailto:ahmadbu648@gmail.com">ahmadbu648@gmail.com</a></p>
+
+<img src="./assets/footer.svg" width="100%" />
